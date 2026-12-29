@@ -3,7 +3,7 @@
 	"name": "@turystack/ux-pattern",
 	"description": "Screen UX skill — how each type of product screen is laid out (auth, dashboard, list, grid, detail, form, wizard, overlays, settings, chat, states, editor), web and native mobile, with rules, anti-patterns and low-fi reference wireframes. Installed into .claude/skills and/or .codex/skills via the turystack CLI.",
 	"private": false,
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
 	"publishConfig": {
